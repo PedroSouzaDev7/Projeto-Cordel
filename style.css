@@ -20,7 +20,7 @@ body {
 }
 
 .container {
-    min-width: 400px;
+    min-width: 600px;
 }
 
 header {
@@ -63,22 +63,24 @@ section p {
     padding-bottom: 3rem;
 }
 
-section.imagem {
-    background-color: gray;
-    background-size: cover;
-}
-
 section#imagemback {
+    width: 100%;
     background-image: url(imagens/background001.jpg);
     background-attachment: fixed;
     background-position: center right;
-    box-shadow: inset 6px 6px 14px rgb(0, 0, 0);}
+    box-shadow: inset 6px 6px 14px rgb(0, 0, 0);
+    background-size: cover;
+}
+
 
 section#imagemback2 {
+    width: 100%;
     background-image: url(imagens/background002.jpg);
     background-attachment: fixed;
-    background-position: center center;
+    background-position: center right;
+    background-size: cover;
     box-shadow: inset 6px 6px 14px black;
+
 }
 
 section.imagem > p {
